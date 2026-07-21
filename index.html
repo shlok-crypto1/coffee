@@ -50,16 +50,16 @@ img{display:block;max-width:100%}
 
 /* ---------- navbar ---------- */
 .nav{
-  position:fixed;top:20px;left:50%;transform:translateX(-50%);
-  width:min(1200px,calc(100% - 40px));
+  position:fixed;top:0;left:0;transform:none;
+  width:100%;
   display:flex;align-items:center;justify-content:space-between;
-  padding:18px 32px;border-radius:100px;z-index:100;
+  padding:18px 40px;border-radius:0;z-index:100;
   background:rgba(246,241,234,.55);
   backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
-  border:1px solid rgba(23,23,23,.06);
-  transition:padding .45s var(--ease),background .45s,box-shadow .45s,top .45s var(--ease);
+  border:1px solid rgba(23,23,23,.06);border-top:none;border-left:none;border-right:none;
+  transition:padding .45s var(--ease),background .45s,box-shadow .45s;
 }
-.nav.shrunk{padding:11px 28px;top:12px;background:rgba(246,241,234,.82);box-shadow:0 12px 40px -18px rgba(23,23,23,.25)}
+.nav.shrunk{padding:11px 40px;background:rgba(246,241,234,.92);box-shadow:0 12px 40px -18px rgba(23,23,23,.25)}
 .nav-logo{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.24em;text-decoration:none;color:var(--ink)}
 .nav-logo span{color:var(--accent)}
 .nav-links{display:flex;gap:36px;list-style:none}
